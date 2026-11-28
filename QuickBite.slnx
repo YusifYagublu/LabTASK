@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/docs/">
+    <File Path="../docs/PLAN.md" />
+    <File Path="../docs/README.md" />
+  </Folder>
+  <Project Path="Api/Api.csproj" />
+</Solution>
